@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 2,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "open-isns-0.103.tar.gz",
+      "gost12": "473f19a5ddcd8076886f84e28039fcd597caef70f9bff531ac0061ec9f13d5c5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "open-isns-0.103.tar.gz",
+      "remote_url": null,
+      "sha256": "47499f3ce87a832840884dcf3eedbec8c039f472fe921a5378e3b206a3fc1a32",
+      "size": 254988,
+      "token": "open-isns-0.103.tar.gz",
+      "wanted": "open-isns-0.103.tar.gz"
+    },
+    {
+      "dst_name": "isnsd.service",
+      "gost12": "245b1a14d3e123b3e2a99c6342c46333bb85315753b9e9183420ecd4113a81d5",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "isnsd.service",
+      "remote_url": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/isnsd.service",
+      "sha256": "6961d8aa73c65ff233d19735dec7eeb61f9bda2badbd560435e687614b81e608",
+      "size": 130,
+      "token": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/isnsd.service",
+      "wanted": "isnsd.service"
+    },
+    {
+      "dst_name": "test_as_installed.patch",
+      "gost12": "d199845769c26b7111df875b6608a8393290a41230700a45ab78c29a99f2ade5",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "test_as_installed.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/test_as_installed.patch",
+      "sha256": "956fd7c01152e0254b62b60e58d7d3f959c095b3bc40cf6be7ab6156d212caa3",
+      "size": 1940,
+      "token": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/test_as_installed.patch",
+      "wanted": "test_as_installed.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "isns-utils",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.103-1",
+    "name": "isns-utils",
+    "release": "1",
+    "version": "0.103"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "isns-utils.spec",
+    "gost12": "00d13a7be7cf21cb1a11f70b8a1aaef4f95cc6f0c206087e3ec39a423e8f5791",
+    "preprocessed_sha256": "549152447abb71898b02187bb71b3c6d4f6bc3e3beebfb2aaa89ed37d5db2cda",
+    "sha256": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e"
+  }
+}

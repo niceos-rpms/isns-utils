@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/open-iscsi/open-isns"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "isns-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "isns-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.103-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b357bbb8d816b741fa98282139290ff2d5e64773fe9c2397be513f4d24d0bf3f"
+        }
+      ],
+      "purl": "pkg:rpm/isns-utils@0.103-1",
+      "type": "library",
+      "version": "0.103-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "47499f3ce87a832840884dcf3eedbec8c039f472fe921a5378e3b206a3fc1a32"
+        }
+      ],
+      "name": "open-isns-0.103.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "open-isns-0.103.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "open-isns-0.103.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6961d8aa73c65ff233d19735dec7eeb61f9bda2badbd560435e687614b81e608"
+        }
+      ],
+      "name": "isnsd.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/isnsd.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "isnsd.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "956fd7c01152e0254b62b60e58d7d3f959c095b3bc40cf6be7ab6156d212caa3"
+        }
+      ],
+      "name": "test_as_installed.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/test_as_installed.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "test_as_installed.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/open-iscsi/open-isns"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "isns-utils",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "isns-utils"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.103-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b357bbb8d816b741fa98282139290ff2d5e64773fe9c2397be513f4d24d0bf3f"
+        }
+      ],
+      "purl": "pkg:rpm/isns-utils@0.103-1",
+      "type": "library",
+      "version": "0.103-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,133 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:open-iscsi:open-isns:*:*:*:*:*:*:*:*",
+      "reason": "github open-iscsi/open-isns"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:isns-utils:isns-utils:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "meson",
+      "ninja-build",
+      "pkgconfig",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "isns-utils-libs(x86-64) = 0.103-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/isns-utils@0.103-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b357bbb8d816b741fa98282139290ff2d5e64773fe9c2397be513f4d24d0bf3f",
+  "metadata_format": 2,
+  "package_dir": "isns-utils",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/isns-utils.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "open-isns-0.103.tar.gz",
+        "gost12": "473f19a5ddcd8076886f84e28039fcd597caef70f9bff531ac0061ec9f13d5c5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "open-isns-0.103.tar.gz",
+        "remote_url": null,
+        "sha256": "47499f3ce87a832840884dcf3eedbec8c039f472fe921a5378e3b206a3fc1a32",
+        "size": 254988,
+        "token": "open-isns-0.103.tar.gz",
+        "wanted": "open-isns-0.103.tar.gz"
+      },
+      {
+        "dst_name": "isnsd.service",
+        "gost12": "245b1a14d3e123b3e2a99c6342c46333bb85315753b9e9183420ecd4113a81d5",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "isnsd.service",
+        "remote_url": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/isnsd.service",
+        "sha256": "6961d8aa73c65ff233d19735dec7eeb61f9bda2badbd560435e687614b81e608",
+        "size": 130,
+        "token": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/isnsd.service",
+        "wanted": "isnsd.service"
+      },
+      {
+        "dst_name": "test_as_installed.patch",
+        "gost12": "d199845769c26b7111df875b6608a8393290a41230700a45ab78c29a99f2ade5",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "test_as_installed.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/test_as_installed.patch",
+        "sha256": "956fd7c01152e0254b62b60e58d7d3f959c095b3bc40cf6be7ab6156d212caa3",
+        "size": 1940,
+        "token": "https://src.fedoraproject.org/rpms/isns-utils/raw/rawhide/f/test_as_installed.patch",
+        "wanted": "test_as_installed.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 2,
+    "total": 3
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.103-1",
+    "gost12": "00d13a7be7cf21cb1a11f70b8a1aaef4f95cc6f0c206087e3ec39a423e8f5791",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "isns-utils",
+    "preprocessed_sha256": "549152447abb71898b02187bb71b3c6d4f6bc3e3beebfb2aaa89ed37d5db2cda",
+    "release": "1",
+    "sha256": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e",
+    "summary": "Utilities for working with iSNS (Internet Storage Name Service)",
+    "url": "https://github.com/open-iscsi/open-isns",
+    "version": "0.103"
+  },
+  "upstream_hints": {
+    "github": [
+      "open-iscsi/open-isns"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "isns-utils",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.103-1",
+        "old": "0.103-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "isns-utils",
+        "old": "isns-utils"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.103",
+        "old": "0.103"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 3,
+      "old_total": 3,
+      "removed": [],
+      "unchanged": [
+        "isnsd.service",
+        "open-isns-0.103.tar.gz",
+        "test_as_installed.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e",
+      "exists_in_core": true,
+      "new_sha256": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e",
+      "old_lock_sha256": "c4353b236aec08a1957c9f048c367b1b11feefbbb56febe2b6e5f064dbe3b32e"
+    },
+    "spec_file": "isns-utils.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "isns-utils",
+  "run_id": "20260427T175349Z"
+}
